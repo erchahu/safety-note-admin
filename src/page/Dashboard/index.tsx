@@ -1,12 +1,13 @@
 import { Flex } from "antd";
 import { memo } from "react";
-import { CountMaps } from "./components";
+import { CountMaps, LineCharts } from "./components";
 
 const Dashboard = () => {
 
   return (
-    <Flex vertical gap={10}>
+    <Flex style={{ marginLeft: 10, marginRight: 10 }} vertical gap={10}>
       <CountMaps />
+      <LineCharts />
     </Flex>
   );
 };
